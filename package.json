@@ -51,13 +51,13 @@
     "@commitlint/config-angular": "19.3.0",
     "@commitlint/config-conventional": "19.2.2",
     "@jscutlery/semver": "^5.6.0",
-    "@nx/devkit": "22.5.0",
-    "@nx/eslint": "22.5.0",
-    "@nx/eslint-plugin": "22.5.0",
-    "@nx/jest": "22.5.0",
-    "@nx/js": "22.5.0",
-    "@nx/playwright": "22.5.0",
-    "@nx/workspace": "22.5.0",
+    "@nx/devkit": "22.5.2",
+    "@nx/eslint": "22.5.2",
+    "@nx/eslint-plugin": "22.5.2",
+    "@nx/jest": "22.5.2",
+    "@nx/js": "22.5.2",
+    "@nx/playwright": "22.5.2",
+    "@nx/workspace": "22.5.2",
     "@playwright/test": "^1.36.0",
     "@schematics/angular": "21.1.4",
     "@swc-node/register": "1.11.1",
@@ -81,7 +81,7 @@
     "jest-preset-angular": "16.0.0",
     "jsonc-eslint-parser": "^2.1.0",
     "ng-packagr": "21.1.0",
-    "nx": "22.5.0",
+    "nx": "22.5.2",
     "postcss": "^8.4.5",
     "postcss-import": "~14.1.0",
     "postcss-preset-env": "~7.5.0",
@@ -93,8 +93,9 @@
   },
   "overrides": {
     "@jscutlery/semver": {
-      "@nx/devkit": "22.5.0"
-    }
+      "@nx/devkit": "22.5.2"
+    },
+    "minimatch": "10.2.1"
   },
   "workspaces": [
     "query/**",
